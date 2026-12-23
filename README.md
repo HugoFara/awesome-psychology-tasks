@@ -157,6 +157,7 @@ Where to find ready-made experiment implementations.
 | [PsychoPyParadigms](https://github.com/djangraw/PsychoPyParadigms) | PsychoPy | Varies · **15 indexed** | Community collection of PsychoPy experiment implementations. |
 | [NCMlab/CognitiveTasks](https://github.com/NCMlab/CognitiveTasks) | Various | Varies · **12 indexed** | Cognitive assessment tasks with GUIs. |
 | [TaskBeacon Tasks](https://github.com/TaskBeacon) | PsychoPy / jsPsych | Growing · **39 indexed** | Standardized paradigms (BART, Go/No-Go, Stop-Signal, AX-CPT, MID, Emotional Dot Probe, etc.) with structured formats. |
+| [Open Psychology Paradigms & DOPSYCHO Free Demos](https://github.com/max7107118046-web/open-psychology-paradigms) | jsPsych | 4 offline + 3 web demos | MIT-licensed zero-CDN offline jsPsych paradigms (Stroop, Flanker, Go/No-Go, 2-Back) paired with zero-login browser-runnable cognitive demos ([Stroop](https://www.dopsycho.com/demos/stroop-test-online), [N-Back](https://www.dopsycho.com/demos/n-back-working-memory-test), [Reaction Time](https://www.dopsycho.com/demos/reaction-time-test)). |
 
 ### Collaborative Replication Projects
 
