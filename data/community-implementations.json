@@ -41697,5 +41697,131 @@
         }
       ]
     }
+  },
+  {
+    "id": 12346,
+    "createdDate": "2026-12-25",
+    "name": "Simple Reaction Time · Brain Speed Test (browser)",
+    "domains": [
+      "Attention"
+    ],
+    "description": "Click as soon as the screen turns green; reaction time in milliseconds, false starts are replayed. Free, runs in the browser, no sign-up.",
+    "paradigm": "simple-reaction-time",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/reaction-time-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12347,
+    "createdDate": "2026-12-25",
+    "name": "Choice Reaction Time · Brain Speed Test (browser)",
+    "domains": [
+      "Attention"
+    ],
+    "description": "Four colours mapped to four keys, 10 rounds; press the matching key as fast as possible (Hick's law contrast with the simple version). Free, runs in the browser, no sign-up.",
+    "paradigm": "choice-reaction-time",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/choice-reaction-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12348,
+    "createdDate": "2026-12-25",
+    "name": "Go/No-Go · Brain Speed Test (browser)",
+    "domains": [
+      "Executive Function"
+    ],
+    "description": "20 signals, 14 green (go) and 6 red (no-go): tap on green, withhold on red; reports speed on go trials and taps on no-go trials. Free, runs in the browser, no sign-up.",
+    "paradigm": "go-no-go",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/go-no-go-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12349,
+    "createdDate": "2026-12-25",
+    "name": "Stroop Task · Brain Speed Test (browser)",
+    "domains": [
+      "Attention"
+    ],
+    "description": "Pick the ink colour, not the word, for 20 seconds; 70 percent of trials are incongruent; reports accuracy and average response time. Free, runs in the browser, no sign-up.",
+    "paradigm": "stroop-task",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/stroop-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12350,
+    "createdDate": "2026-12-25",
+    "name": "Digit Span (Forward) · Brain Speed Test (browser)",
+    "domains": [
+      "Memory"
+    ],
+    "description": "A growing digit sequence is shown, then hidden; type it back. One digit is added per level (forward span). Free, runs in the browser, no sign-up.",
+    "paradigm": "digit-span",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/number-memory-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12351,
+    "createdDate": "2026-12-25",
+    "name": "Corsi-style Sequence Memory · Brain Speed Test (browser)",
+    "domains": [
+      "Memory"
+    ],
+    "description": "Squares on a grid light up in order; repeat the pattern. The sequence gets longer each level (Corsi-style visuospatial span). Free, runs in the browser, no sign-up.",
+    "paradigm": "corsi-block-tapping",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/sequence-memory-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "id": 12352,
+    "createdDate": "2026-12-25",
+    "name": "Matrix Reasoning · Brain Speed Test (browser)",
+    "domains": [
+      "Reasoning"
+    ],
+    "description": "Ten 3x3 pattern matrices with a missing tile and rising difficulty, scored with time. Free, runs in the browser, no sign-up.",
+    "paradigm": "matrix-reasoning",
+    "tier": "community",
+    "platform": "z-ax",
+    "languages": [
+      "English"
+    ],
+    "url": "https://z-ax.com/mindspeed/matrix-reasoning-test/",
+    "credits": "Source: Brain Speed Test web tasks (z-ax.com/mindspeed), free browser demos by the authors of the Brain Speed Test app.",
+    "lastModified": "2026-12-25"
   }
 ]
