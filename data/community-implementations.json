@@ -41697,5 +41697,143 @@
         }
       ]
     }
+  },
+  {
+    "id": 12346,
+    "createdDate": "2026-12-27",
+    "name": "Stroop Challenge · Phases of Vidya",
+    "domains": [
+      "Attention"
+    ],
+    "description": "Untimed Stroop round scored on accuracy, with a rule-switch mode and three printable cards for timing by hand. Teaching demonstration: no data export.",
+    "paradigm": "stroop-task",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/stroop-challenge/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
+  },
+  {
+    "id": 12347,
+    "createdDate": "2026-12-27",
+    "name": "N-Back: One Moon Back · Phases of Vidya",
+    "domains": [
+      "Memory"
+    ],
+    "description": "Spatial 1-back, 2-back and 3-back with match/different responses and an accuracy score. Teaching demonstration: no data export.",
+    "paradigm": "n-back",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/n-back/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
+  },
+  {
+    "id": 12348,
+    "createdDate": "2026-12-27",
+    "name": "Memory Trail · Phases of Vidya",
+    "domains": [
+      "Memory"
+    ],
+    "description": "Corsi-style spatial sequence recall, forwards or backwards. Teaching demonstration: not the standardised block layout, no data export.",
+    "paradigm": "corsi-block-tapping",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/memory-trail/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
+  },
+  {
+    "id": 12349,
+    "createdDate": "2026-12-27",
+    "name": "Reaction Time Test · Phases of Vidya",
+    "domains": [
+      "Attention"
+    ],
+    "description": "Five valid simple reaction time trials with false starts excluded, and an average at the end. Teaching demonstration: device delay is not corrected.",
+    "paradigm": "simple-reaction-time",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/reaction-time/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
+  },
+  {
+    "id": 12350,
+    "createdDate": "2026-12-27",
+    "name": "Ultimatum Game: A Fair Share · Phases of Vidya",
+    "domains": [
+      "Decision Making"
+    ],
+    "description": "Ultimatum and dictator rounds from both sides, against set rules, to show how each choice pays. Teaching demonstration: single player.",
+    "paradigm": "ultimatum-game",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/fair-split/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
+  },
+  {
+    "id": 12351,
+    "createdDate": "2026-12-27",
+    "name": "Prisoner's Dilemma: Trust Game · Phases of Vidya",
+    "domains": [
+      "Decision Making"
+    ],
+    "description": "Repeated prisoner's dilemma against tit-for-tat, always-cooperate and alternating partners. Teaching demonstration: single player.",
+    "paradigm": "prisoner-s-dilemma",
+    "tier": "community",
+    "platform": "phases-of-vidya",
+    "languages": [
+      "English"
+    ],
+    "url": "https://www.phasesofvidya.com/games/trust-game/",
+    "credits": "Source: Phases of Vidya. Free to play in the browser, no account.",
+    "provenance": {
+      "source": "manual",
+      "fetchedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-27",
+      "verificationResult": "passed"
+    }
   }
 ]
